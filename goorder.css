@@ -85,3 +85,19 @@ hr,.border-bottom,.border-top{border-color:var(--dt-line)!important}
   .card-title{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){.menu-item:hover .card{transform:none}}
+
+
+/* ===== v2 (2026-12-09): hero, karty ze zdjeciami, stopka, kategorie ===== */
+.hero-bg,.hero-bg-image{background:none!important;background-image:none!important}
+.hero{margin-top:12px}
+.hero-content{border-radius:16px;overflow:hidden}
+.big-image-container{border-radius:16px!important;border:0!important;box-shadow:none!important;background-color:#EB320F}
+.nav-categories-wrapper,.nav-tabs-top{background:#FFF3E2!important;border-bottom:1px solid #DFC9BA!important}
+.nav-categories-wrapper .nav-link{font-weight:600;padding:12px 4px}
+.nav-categories-wrapper .nav-link.active{color:#C92A0D!important;border-bottom:3px solid #C92A0D!important}
+.menu-item .card{overflow:hidden}
+.menu-item .card img{object-fit:contain!important;background:#FFFEFC}
+.card-title{font-size:18px!important;line-height:1.2;margin-bottom:6px}
+.footer-store{background:#541B20!important;color:#FFF3E2!important;border-radius:16px}
+.footer-store *{color:#FFF3E2!important}
+.promo-top-banner .btn{min-height:32px!important;padding:4px 14px!important;font-size:11px!important}
