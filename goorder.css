@@ -1,0 +1,87 @@
+/* Deeptroit PIZZA — styl dla deeptroitpizza.goorder.pl
+   Zrodlo: Deeptroit Design System v0.5 (tokeny, typografia, przyciski).
+   Hostowany plik dla pola "Link do css" w GoOrder (Sklepy > Wyglad Twojego sklepu).
+   Fonty: DM Sans z Google Fonts. Favorit dopiero po zakupie licencji. */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+
+:root{
+  --dt-red:#EB320F; --dt-action:#C92A0D; --dt-action-hover:#B3230B;
+  --dt-cream:#FFF3E2; --dt-paper:#FFFEFC; --dt-ink:#541B20; --dt-muted:#806064;
+  --dt-line:#DFC9BA; --dt-soft:#F5E8DC; --dt-control:#987D6D; --dt-selected:#FFF0E8; --dt-focus:#28556D;
+  --dt-ui:'DM Sans',Arial,sans-serif;
+  --dt-cta:FavoritExtraBold,'DM Sans',Arial,sans-serif;
+  --dt-head:FavoritBlack,'DM Sans',Arial,sans-serif;
+
+  /* nadpisanie zmiennych Bootstrapa używanych przez GoOrder */
+  --bs-primary:#C92A0D; --bs-primary-rgb:201,42,13;
+  --bs-link-color:#C92A0D; --bs-link-hover-color:#B3230B;
+  --bs-body-color:#541B20; --bs-body-bg:#FFF3E2;
+  --bs-body-font-family:'DM Sans',Arial,sans-serif;
+}
+
+/* --- baza --- */
+html,body,.App,.main,.main-content,.menu-page{background:var(--dt-cream)!important;color:var(--dt-ink);font-family:var(--dt-ui)!important}
+body,.card,.card-text,.form-control,.nav-link,.btn,input,select,textarea{font-family:var(--dt-ui)}
+a{color:var(--dt-action)} a:hover{color:var(--dt-action-hover)}
+:focus-visible{outline:3px solid var(--dt-focus)!important;outline-offset:2px}
+
+/* --- górny baner (Deeptroit Club) --- */
+.promo-top-banner,.promo-top-banner>*{font-family:var(--dt-ui)}
+.promo-top-banner{background:var(--dt-ink)!important;color:var(--dt-cream)!important}
+.promo-top-banner .btn{background:var(--dt-action)!important;border:1px solid var(--dt-action)!important;color:var(--dt-cream)!important;border-radius:999px!important;font-family:var(--dt-cta);font-weight:800;text-transform:uppercase;font-size:12px;padding:6px 16px}
+.promo-top-banner .btn:hover{background:var(--dt-action-hover)!important}
+
+/* --- nawigacja --- */
+.navbar{background:var(--dt-paper)!important;border-bottom:1px solid var(--dt-line)}
+.navbar-brand,.logo-text{color:var(--dt-ink)!important;font-family:var(--dt-head);font-weight:900;letter-spacing:.02em;text-transform:uppercase}
+.btn-icon{color:var(--dt-ink)!important;border-radius:999px!important;min-width:44px;min-height:44px}
+.btn-icon:hover{background:var(--dt-soft)!important}
+
+/* --- kategorie i nagłówki sekcji --- */
+.nav-link{color:var(--dt-muted)!important;font-weight:500}
+.nav-link:hover{color:var(--dt-ink)!important}
+.nav-link.active{color:var(--dt-action)!important;border-bottom:2px solid var(--dt-action)!important;font-weight:700}
+.menu-category-header h4,.menu-category-header .h4{font-family:var(--dt-ui);font-weight:700;font-size:28px;color:var(--dt-ink)}
+
+/* --- wyszukiwarka i pola --- */
+.form-control,input[type=text],input[type=search],input[type=tel],input[type=email],select,textarea{background:var(--dt-paper)!important;border:1px solid var(--dt-control)!important;border-radius:8px!important;color:var(--dt-ink)!important;min-height:48px}
+.form-control::placeholder{color:var(--dt-muted)}
+.form-control:focus{border-color:var(--dt-focus)!important;box-shadow:0 0 0 3px rgba(40,85,109,.25)!important}
+
+/* --- karty produktów --- */
+.menu-item .card,.card{background:var(--dt-paper)!important;border:1px solid var(--dt-line)!important;border-radius:12px!important;box-shadow:none!important;transition:transform .25s,box-shadow .25s}
+.menu-item:hover .card{transform:translateY(-2px);box-shadow:0 6px 18px rgba(84,27,32,.12)!important}
+.card-title{font-family:var(--dt-ui);font-weight:700;font-size:17px;color:var(--dt-ink)!important}
+.card-text{color:var(--dt-muted)!important;font-size:13px}
+.price,.price-bottom{color:var(--dt-action)!important;font-weight:600;font-size:17px}
+.rounded-icon,.rounded-icons-container .rounded-icon{background:var(--dt-selected)!important;color:var(--dt-action)!important}
+.card-img,.image-svg{border-radius:8px}
+
+/* --- przyciski (CTA: pełny czerwony, pill, Favorit CAPS) --- */
+.btn-primary,.btn-success,.btn-add,.btn-checkout,button[type=submit]{
+  background:var(--dt-action)!important;border:1px solid var(--dt-action)!important;color:var(--dt-cream)!important;
+  border-radius:999px!important;min-height:48px;padding:10px 24px;
+  font-family:var(--dt-cta);font-weight:800;text-transform:uppercase;letter-spacing:0;line-height:1.2}
+.btn-primary:hover,.btn-success:hover,.btn-add:hover,.btn-checkout:hover,button[type=submit]:hover{background:var(--dt-action-hover)!important;border-color:var(--dt-action-hover)!important}
+.btn-primary:disabled,.btn-success:disabled,.btn:disabled{background:var(--dt-soft)!important;border-color:var(--dt-line)!important;color:var(--dt-muted)!important}
+.btn-outline-primary,.btn-outline-secondary,.btn-secondary,.btn-light{
+  background:transparent!important;border:1px solid var(--dt-action)!important;color:var(--dt-action)!important;
+  border-radius:999px!important;min-height:48px;font-family:var(--dt-cta);font-weight:800;text-transform:uppercase}
+.btn-outline-primary:hover,.btn-outline-secondary:hover,.btn-secondary:hover,.btn-light:hover{background:var(--dt-soft)!important}
+
+/* --- koszyk, okna, listy --- */
+.modal-content,.offcanvas,.dropdown-menu,.list-group-item{background:var(--dt-paper)!important;color:var(--dt-ink);border-color:var(--dt-line)!important;border-radius:12px}
+.modal-title,.offcanvas-title{font-weight:700;color:var(--dt-ink)}
+.badge,.cart-count{background:var(--dt-action)!important;color:var(--dt-cream)!important}
+.body-cart-sticky .btn{box-shadow:0 6px 18px rgba(84,27,32,.25)}
+.opening-hours-success{color:#285C36!important}
+hr,.border-bottom,.border-top{border-color:var(--dt-line)!important}
+
+/* --- mobile --- */
+@media (max-width:760px){
+  .menu-category-header h4,.menu-category-header .h4{font-size:22px}
+  .card-title{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){.menu-item:hover .card{transform:none}}
