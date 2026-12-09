@@ -122,3 +122,9 @@ h1,h2,h3,.menu-category-header h4{text-transform:uppercase;letter-spacing:-.02em
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #28556D!important;outline-offset:3px}
 .form-control{border-color:#987D6D!important;border-radius:8px!important}
 .promo-top-banner{background:#541B20!important;color:#FFF3E2!important}
+
+
+/* ===== v4 (2026-12-09): banery kampanii obok siebie, proporcja 16:7 ===== */
+.dt-banners{display:flex!important;flex-wrap:nowrap;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 16px!important;padding:0}
+.dt-banners img{flex:0 0 calc(50% - 6px)!important;width:calc(50% - 6px)!important;max-width:none!important;aspect-ratio:16/7;height:auto!important;object-fit:cover;scroll-snap-align:start;border-radius:0!important}
+@media (max-width:768px){.dt-banners img{flex-basis:85%!important;width:85%!important}}
