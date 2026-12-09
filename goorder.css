@@ -101,3 +101,24 @@ hr,.border-bottom,.border-top{border-color:var(--dt-line)!important}
 .footer-store{background:#541B20!important;color:#FFF3E2!important;border-radius:16px}
 .footer-store *{color:#FFF3E2!important}
 .promo-top-banner .btn{min-height:32px!important;padding:4px 14px!important;font-size:11px!important}
+
+
+/* ===== v3 (2026-12-09): zgodnosc z Design System v0.5 i prototypem ===== */
+body,.main,.main-content,.menu-page{background:#FFF3E2!important}
+.big-image-container,.hero-content{border-radius:0!important}
+.dt-banners{display:grid;gap:12px;margin:0 0 16px}
+.dt-banners img{display:block;width:100%;max-width:100%;height:auto;border-radius:0}
+.menu-item .card{border-radius:0!important;border:1px solid #DFC9BA!important;background:#FFFEFC!important}
+.menu-item .card img{border-radius:0!important;border:0!important}
+.footer-store{border-radius:0!important;background:#541B20!important;color:#FFF8ED!important}
+.footer-store *{color:#FFF8ED!important}
+h1,h2,h3,.menu-category-header h4{text-transform:uppercase;letter-spacing:-.02em;color:#EB320F;font-weight:800}
+.card-title{color:#541B20!important;text-transform:none!important;letter-spacing:0!important;font-weight:600!important}
+.btn,.btn-primary{border-radius:999px!important}
+.btn-primary{background:#C92A0D!important;border-color:#C92A0D!important;color:#FFF3E2!important}
+.btn-primary:hover{background:#B3230B!important;border-color:#B3230B!important}
+.btn-primary:active{background:#9E200A!important;border-color:#9E200A!important}
+.btn:disabled,.btn.disabled{background:#EADBD2!important;border-color:#EADBD2!important;color:#806064!important}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #28556D!important;outline-offset:3px}
+.form-control{border-color:#987D6D!important;border-radius:8px!important}
+.promo-top-banner{background:#541B20!important;color:#FFF3E2!important}
