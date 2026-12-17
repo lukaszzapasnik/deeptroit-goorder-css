@@ -128,3 +128,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #2855
 .dt-banners{display:flex!important;flex-wrap:nowrap;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 16px!important;padding:0}
 .dt-banners img{flex:0 0 calc(50% - 6px)!important;width:calc(50% - 6px)!important;max-width:none!important;aspect-ratio:16/7;height:auto!important;object-fit:cover;scroll-snap-align:start;border-radius:0!important}
 @media (max-width:768px){.dt-banners img{flex-basis:85%!important;width:85%!important}}
+
+/* ===== v5 (2026-12-17): odstepy w kartach produktow ===== */
+.card-body{padding:10px 12px 12px!important}
+.card-title,.card-text,.price,.price-bottom{padding-left:0;padding-right:0}
+.card-text{overflow-wrap:anywhere}
